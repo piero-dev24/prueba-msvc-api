@@ -1,0 +1,38 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MsvcOrderApplication",
+            "request": "launch",
+            "mainClass": "com.sistema.comercio.msvc_order.MsvcOrderApplication",
+            "projectName": "msvc_order"
+        },
+        {
+            "type": "java",
+            "name": "MsvcProductoApplication",
+            "request": "launch",
+            "mainClass": "com.msvc.producto.MsvcProductoApplication",
+            "projectName": "msvc_producto"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-MsvcClienteApplication<msvc_cliente>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.msvc.cliente.MsvcClienteApplication",
+            "projectName": "msvc_cliente",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-Main<sistema_comercio>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.sistema.comercio.Main",
+            "projectName": "sistema_comercio",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
